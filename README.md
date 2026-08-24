@@ -1,241 +1,244 @@
-<h1 align="center">Hola, soy Leonardo Matías Condori Navarro 👋</h1>
+<div align="center">
 
-<h3 align="center">
-Estudiante de Ingeniería de Software | Data Analytics | Python | SQL Server | Power BI | Desarrollo Web
-</h3>
+```txt
+╭────────────────────────────────────────────────────────────────╮
+│                                                                │
+│   leonardo@dev:~$ whoami                                       │
+│                                                                │
+│   Leonardo Matías Condori Navarro                              │
+│   Estudiante de Ingeniería de Software · Lima, Perú            │
+│                                                                │
+│   → Data Analytics · Desarrollo Web · Bases de datos           │
+│   → Automatización · QA/Testing · Soluciones tecnológicas      │
+│                                                                │
+╰────────────────────────────────────────────────────────────────╯
+```
 
-<p align="center">
-  <a href="https://github.com/Leonardnt01">
-    <img src="https://komarev.com/ghpvc/?username=TU_USUARIO_GITHUB&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  </a>
-</p>
+<a href="https://linkedin.com/in/leonardo-condori">
+  <img src="https://img.shields.io/badge/linkedin-3FB950?style=flat-square&logo=linkedin&logoColor=0D1117&labelColor=0D1117" alt="LinkedIn">
+</a>
+<a href="mailto:TU_CORREO_PROFESIONAL">
+  <img src="https://img.shields.io/badge/correo-3FB950?style=flat-square&logo=gmail&logoColor=0D1117&labelColor=0D1117" alt="Correo">
+</a>
+<a href="https://portafolio-lc.vercel.app/">
+  <img src="https://img.shields.io/badge/portafolio-3FB950?style=flat-square&logo=vercel&logoColor=0D1117&labelColor=0D1117" alt="Portafolio">
+</a>
+<img src="https://img.shields.io/badge/estado-buscando%20pr%C3%A1cticas%20%7C%20primer%20empleo-0D1117?style=flat-square&labelColor=0D1117&color=21262D" alt="Estado">
 
----
+</div>
 
-## 👨‍💻 Sobre mí
+```console
+leonardo@dev:~$ cat perfil.yml
+```
 
-Soy estudiante de **Ingeniería de Software** en la **Universidad Tecnológica del Perú**, actualmente en IX ciclo.  
-Me interesa el desarrollo de soluciones tecnológicas orientadas a **datos, automatización, desarrollo web y calidad de software**.
+```yaml
+nombre:       Leonardo Matías Condori Navarro
+usuario:      Leonardnt01
+ubicacion:    Lima, Perú
+universidad:  Universidad Tecnológica del Perú
+carrera:      Ingeniería de Software — IX ciclo
 
-Tengo experiencia académica y personal trabajando con herramientas como **Python, SQL Server, Power BI, Excel avanzado, Power Query, Next.js, React, Supabase, Java y SQLite**.
+perfil:
+  - Estudiante de Ingeniería de Software con enfoque en datos, desarrollo web y automatización.
+  - Interés en construir soluciones tecnológicas útiles, ordenadas y orientadas a resultados.
+  - Experiencia combinando herramientas de software, análisis de información y calidad de procesos.
 
-Actualmente estoy fortaleciendo mi perfil hacia roles como:
+enfoque:
+  - Data Analytics con Python, SQL Server, Power BI, Excel y Power Query
+  - Desarrollo web con React, Next.js, TypeScript, Tailwind CSS y Supabase
+  - Bases de datos, automatización de procesos y testing de software
+  - Machine Learning aplicado a gestión, planificación y toma de decisiones
 
-- Analista de Datos Junior
-- Practicante de Data Analytics
-- Desarrollador de Software Junior
-- Desarrollador Full Stack Junior
-- QA / Testing Trainee
+buscando:
+  - Prácticas preprofesionales
+  - Primer empleo en tecnología
+  - Oportunidades como Analista de Datos Junior o Desarrollador Junior
+```
 
----
+```console
+leonardo@dev:~$ tree ~/stack
+```
 
-## 🚀 Tecnologías y herramientas
-
-### Lenguajes
+```bash
+~/stack
+├── datos/
+│   ├── python
+│   ├── sql-server
+│   ├── power-bi
+│   ├── power-query
+│   ├── excel
+│   └── sqlite
+│
+├── web/
+│   ├── javascript
+│   ├── typescript
+│   ├── react
+│   ├── next.js
+│   ├── tailwind-css
+│   └── supabase
+│
+├── mobile/
+│   ├── java
+│   ├── android-studio
+│   └── sqlite
+│
+├── testing/
+│   ├── jmeter
+│   ├── selenium-ide
+│   └── iso-iec-25010
+│
+└── herramientas/
+    ├── git
+    ├── github
+    ├── vercel
+    ├── power-automate
+    ├── microsoft-teams
+    └── sharepoint
+```
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3FB950" alt="Python">
+  <img src="https://img.shields.io/badge/SQL_Server-0D1117?style=flat-square&logo=microsoftsqlserver&logoColor=3FB950" alt="SQL Server">
+  <img src="https://img.shields.io/badge/Power_BI-0D1117?style=flat-square&logo=powerbi&logoColor=3FB950" alt="Power BI">
+  <img src="https://img.shields.io/badge/Excel-0D1117?style=flat-square&logo=microsoftexcel&logoColor=3FB950" alt="Excel">
+  <img src="https://img.shields.io/badge/Power_Query-0D1117?style=flat-square&logo=microsoftexcel&logoColor=3FB950" alt="Power Query">
+  <img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=3FB950" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=3FB950" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3FB950" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=3FB950" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=3FB950" alt="Next.js">
+  <img src="https://img.shields.io/badge/Tailwind-0D1117?style=flat-square&logo=tailwindcss&logoColor=3FB950" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=3FB950" alt="Supabase">
+  <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=3FB950" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=3FB950" alt="GitHub">
+  <img src="https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=3FB950" alt="Vercel">
+  <img src="https://img.shields.io/badge/JMeter-0D1117?style=flat-square&logo=apachejmeter&logoColor=3FB950" alt="JMeter">
+  <img src="https://img.shields.io/badge/Selenium-0D1117?style=flat-square&logo=selenium&logoColor=3FB950" alt="Selenium">
 </p>
 
-### Desarrollo web
+```console
+leonardo@dev:~$ ls -la ~/experiencia
+```
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</p>
+```bash
+drwxr-xr-x  foundever-aon/       Atención bilingüe · KPIs · SLA · Excel · Teams
+drwxr-xr-x  mentor-campus/       Orientación a estudiantes · Comunicación · Apoyo académico
+drwxr-xr-x  proyectos-utp/       Desarrollo · Datos · Testing · Automatización
+```
 
-### Datos y analítica
+**`foundever-aon/`** — Experiencia como agente bilingüe en el área de Benefit Enrollment Center, aplicando comunicación efectiva, precisión, confidencialidad y seguimiento operativo.  
+Trabajé con indicadores de calidad, cumplimiento de SLA, atención de más de 40 interacciones diarias, control de procesos mediante Excel y Teams, y estándares de calidad superiores al 95%.
 
-<p>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data_Analytics-00599C?style=for-the-badge&logo=databricks&logoColor=white" />
-</p>
+**`mentor-campus/`** — Experiencia apoyando y orientando a estudiantes en actividades académicas y de adaptación universitaria, fortaleciendo habilidades de comunicación, organización y liderazgo.
 
-### Herramientas y testing
+**`proyectos-utp/`** — Desarrollo de proyectos académicos y personales enfocados en software, datos, automatización, calidad de software y soluciones web.
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Selenium_IDE-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" />
-</p>
+```console
+leonardo@dev:~$ ls -la ~/proyectos
+```
 
----
+```bash
+drwxr-xr-x  reservas-web/          Next.js · Supabase · Tailwind · PostgreSQL
+drwxr-xr-x  android-sqlite-app/    Java · Android Studio · SQLite
+drwxr-xr-x  automatizaciones/      Power Automate · Forms · SharePoint · Teams
+drwxr-xr-x  qa-performance/        JMeter · Selenium IDE · ISO/IEC 25010
+drwxr-xr-x  data-analytics/        Power BI · SQL Server · Excel · Power Query
+drwxr-xr-x  machine-learning-rsl/  Revisión sistemática · ML · gestión hospitalaria
+```
 
-## 📌 Áreas de interés
+**`reservas-web/`** — Plataforma web de reservas para barberías y spa con gestión de citas, servicios, sedes, roles y panel administrativo.  
+Stack principal: **Next.js, TypeScript, Tailwind CSS, Supabase, PostgreSQL y Vercel**.
 
-- 📊 Data Analytics y visualización de datos
-- 🐍 Python aplicado al análisis de información
-- 🗄️ Bases de datos y SQL Server
-- 🌐 Desarrollo web con React, Next.js y Supabase
-- ⚙️ Automatización de procesos
-- 🧪 QA, testing y calidad de software
-- ☁️ Cloud y despliegue de aplicaciones
-- 🤖 Inteligencia Artificial y Machine Learning aplicado
+**`android-sqlite-app/`** — Aplicación móvil Android con autenticación local, registro de usuarios, navegación entre pantallas y persistencia de datos.  
+Stack principal: **Java, Android Studio y SQLite**.
 
----
+**`automatizaciones/`** — Flujos automatizados para registrar respuestas de formularios, guardar información y notificar a equipos mediante herramientas Microsoft.  
+Stack principal: **Power Automate, Microsoft Forms, SharePoint, Teams y Outlook**.
 
-## 💼 Experiencia
+**`qa-performance/`** — Evaluación de calidad de software aplicando criterios de ISO/IEC 25010, pruebas funcionales y pruebas de rendimiento.  
+Herramientas principales: **JMeter y Selenium IDE**.
 
-### Foundever / AON — Agente Bilingüe  
-**Benefit Enrollment Center | 2026**
+**`data-analytics/`** — Prácticas y proyectos relacionados con limpieza, análisis y visualización de información usando herramientas de datos.  
+Herramientas principales: **Excel avanzado, Power Query, SQL Server, Python y Power BI**.
 
-Experiencia en atención bilingüe para procesos de inscripción de beneficios, aplicando comunicación efectiva, precisión, confidencialidad y seguimiento operativo.
+**`machine-learning-rsl/`** — Investigación académica sobre aplicaciones de Machine Learning en la gestión hospitalaria para apoyar decisiones administrativas y operativas.
 
-Logros y responsabilidades:
+```console
+leonardo@dev:~$ cat intereses.txt
+```
 
-- Atención de más de 40 interacciones diarias.
-- Cumplimiento de indicadores de calidad superiores al 95%.
-- Encuestas de satisfacción superiores al 90%.
-- Seguimiento de procesos mediante Excel y Microsoft Teams.
-- Cumplimiento de protocolos de seguridad, validación y trazabilidad.
-- Trabajo bajo estándares de SLA y control de calidad.
+```txt
+[01] Data Analytics
+[02] Business Intelligence
+[03] Python para análisis y automatización
+[04] SQL Server y bases de datos relacionales
+[05] Desarrollo web full-stack
+[06] Automatización de procesos
+[07] QA, testing y calidad de software
+[08] Machine Learning aplicado a problemas reales
+[09] Cloud, despliegue y herramientas modernas de desarrollo
+```
 
----
+```console
+leonardo@dev:~$ cat aprendiendo.md
+```
 
-## 🧩 Proyectos destacados
+```md
+Actualmente estoy fortaleciendo mis conocimientos en:
 
-### Sistema web de reservas para barberías y spa
+- SQL Server: consultas, filtros, agregaciones, GROUP BY, INNER JOIN y LEFT JOIN.
+- Python aplicado a análisis de datos, automatización y lógica de negocio.
+- Power BI para creación de dashboards, KPIs y reportes interactivos.
+- Power Query para limpieza y transformación de datos.
+- Next.js y Supabase para desarrollo de aplicaciones web modernas.
+- Testing funcional y de rendimiento con herramientas como Selenium IDE y JMeter.
+```
 
-Plataforma web orientada a la gestión de reservas, sedes, servicios, barberos y citas.
+```console
+leonardo@dev:~$ git log --stat --author=Leonardnt01
+```
 
-**Tecnologías:** Next.js, TypeScript, Tailwind CSS, Supabase, PostgreSQL, GitHub, Vercel.
+<div align="center">
 
-Características principales:
+<img src="https://github-readme-stats.vercel.app/api?username=Leonardnt01&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E9E9ED&icon_color=3FB950" alt="GitHub Stats" width="450">
 
-- Autenticación de usuarios.
-- Gestión de roles por sede.
-- Registro y consulta de reservas.
-- Panel administrativo.
-- Base de datos relacional con Supabase.
-- Enfoque en arquitectura modular y escalable.
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leonardnt01&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E9E9ED&icon_color=3FB950" alt="Lenguajes más usados" width="350">
 
----
+</div>
 
-### App móvil Android con Java y SQLite
+```console
+leonardo@dev:~$ locale -a
+```
 
-Aplicación móvil desarrollada en Android Studio con autenticación local y persistencia de datos.
+```bash
+es_PE.UTF-8    español — nativo
+en_US.UTF-8    inglés — avanzado
+```
 
-**Tecnologías:** Java, Android Studio, SQLite.
+```console
+leonardo@dev:~$ cat contacto.json
+```
 
-Características principales:
+```json
+{
+  "github": "https://github.com/Leonardnt01",
+  "linkedin": "https://linkedin.com/in/leonardo-condori",
+  "portafolio": "https://portafolio-lc.vercel.app/",
+  "email": "TU_CORREO_PROFESIONAL"
+}
+```
 
-- Registro de usuarios.
-- Inicio de sesión.
-- Base de datos local.
-- Navegación entre actividades.
-- Gestión básica de perfil de usuario.
+<div align="center">
 
----
+```txt
+╭────────────────────────────────────────────────────────────────╮
+│                                                                │
+│   Siempre abierto a aprender, colaborar y construir            │
+│   soluciones tecnológicas con impacto.                         │
+│                                                                │
+╰────────────────────────────────────────────────────────────────╯
+```
 
-### Automatización con Power Automate
+<img src="https://komarev.com/ghpvc/?username=Leonardnt01&label=visitas&color=3FB950&style=flat-square" alt="Contador de visitas">
 
-Flujo automatizado para registrar respuestas de formularios, almacenarlas y notificar al equipo correspondiente.
-
-**Tecnologías:** Microsoft Forms, SharePoint, Teams, Outlook, Power Automate.
-
-Características principales:
-
-- Captura automática de respuestas.
-- Registro en SharePoint.
-- Notificación por Microsoft Teams.
-- Envío de correo automático.
-- Reducción de tareas manuales y duplicidad de información.
-
----
-
-### Evaluación de calidad de software UTP CLASS+
-
-Proyecto académico orientado a evaluar la calidad de una plataforma educativa utilizando criterios de calidad de software.
-
-**Herramientas:** JMeter, Selenium IDE, ISO/IEC 25010.
-
-Áreas evaluadas:
-
-- Usabilidad.
-- Rendimiento.
-- Seguridad.
-- Confiabilidad.
-- Pruebas funcionales y de carga.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_GITHUB&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO_GITHUB&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_GITHUB&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-## 🌱 Actualmente estoy aprendiendo
-
-- SQL Server para consultas, filtros, agregaciones y joins.
-- Python para análisis de datos y automatización.
-- Power BI para dashboards e indicadores.
-- Desarrollo backend y bases de datos.
-- Buenas prácticas de testing y calidad de software.
-- Desarrollo de sistemas web con Next.js y Supabase.
-
----
-
-## 🎯 Objetivo profesional
-
-Busco oportunidades para aplicar mis conocimientos en proyectos reales relacionados con **analítica de datos, desarrollo de software, automatización y calidad de software**.
-
-Mi objetivo es seguir creciendo como profesional de tecnología, aportando soluciones útiles, ordenadas y orientadas a resultados.
-
----
-
-## 🌎 Idiomas
-
-- Español: Nativo
-- Inglés: Avanzado
-
----
-
-## 📫 Contacto
-
-<p>
-  <a href="https://www.linkedin.com/in/leonardocn/">
-    <img src="https://img.shields.io/badge/LinkedIn-Perfil_profesional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-<p>
-  <a href="mailto:leonardo.matias.01@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<p>
-  <a href="https://portafolio-lc.vercel.app/">
-    <img src="https://img.shields.io/badge/Portafolio-Web-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
-<h3 align="center">Gracias por visitar mi perfil 🚀</h3>
-
-<p align="center">
-Siempre abierto a aprender, colaborar y construir soluciones con impacto.
-</p>
+</div>
