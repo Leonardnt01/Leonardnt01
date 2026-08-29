@@ -85,24 +85,6 @@ Actualmente estoy fortaleciendo mi perfil hacia roles como:
 
 ---
 
-## 💼 Experiencia
-
-### Foundever / AON — Agente Bilingüe  
-**Benefit Enrollment Center | 2026**
-
-Experiencia en atención bilingüe para procesos de inscripción de beneficios, aplicando comunicación efectiva, precisión, confidencialidad y seguimiento operativo.
-
-Logros y responsabilidades:
-
-- Atención de más de 40 interacciones diarias.
-- Cumplimiento de indicadores de calidad superiores al 95%.
-- Encuestas de satisfacción superiores al 90%.
-- Seguimiento de procesos mediante Excel y Microsoft Teams.
-- Cumplimiento de protocolos de seguridad, validación y trazabilidad.
-- Trabajo bajo estándares de SLA y control de calidad.
-
----
-
 ## 🧩 Proyectos destacados
 
 ### Sistema web de reservas para barberías y spa
@@ -122,69 +104,6 @@ Características principales:
 
 ---
 
-### App móvil Android con Java y SQLite
-
-Aplicación móvil desarrollada en Android Studio con autenticación local y persistencia de datos.
-
-**Tecnologías:** Java, Android Studio, SQLite.
-
-Características principales:
-
-- Registro de usuarios.
-- Inicio de sesión.
-- Base de datos local.
-- Navegación entre actividades.
-- Gestión básica de perfil de usuario.
-
----
-
-### Automatización con Power Automate
-
-Flujo automatizado para registrar respuestas de formularios, almacenarlas y notificar al equipo correspondiente.
-
-**Tecnologías:** Microsoft Forms, SharePoint, Teams, Outlook, Power Automate.
-
-Características principales:
-
-- Captura automática de respuestas.
-- Registro en SharePoint.
-- Notificación por Microsoft Teams.
-- Envío de correo automático.
-- Reducción de tareas manuales y duplicidad de información.
-
----
-
-### Evaluación de calidad de software UTP CLASS+
-
-Proyecto académico orientado a evaluar la calidad de una plataforma educativa utilizando criterios de calidad de software.
-
-**Herramientas:** JMeter, Selenium IDE, ISO/IEC 25010.
-
-Áreas evaluadas:
-
-- Usabilidad.
-- Rendimiento.
-- Seguridad.
-- Confiabilidad.
-- Pruebas funcionales y de carga.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_GITHUB&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO_GITHUB&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_GITHUB&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
 
 ## 🌱 Actualmente estoy aprendiendo
 
