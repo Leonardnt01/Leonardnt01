@@ -36,7 +36,7 @@ nombre:       Leonardo Matías Condori Navarro
 usuario:      Leonardnt01
 ubicacion:    Lima, Perú
 universidad:  Universidad Tecnológica del Perú
-carrera:      Ingeniería de Software — IX ciclo
+carrera:      Ingeniería de Software — X ciclo
 
 perfil:
   - Estudiante de Ingeniería de Software con enfoque en datos, desarrollo web y automatización.
@@ -114,41 +114,25 @@ leonardo@dev:~$ tree ~/stack
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 
-### Datos y analítica
 
-<p>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data_Analytics-00599C?style=for-the-badge&logo=databricks&logoColor=white" />
-</p>
 
-### Herramientas y testing
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Selenium_IDE-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" />
-</p>
 
 ---
 
-## 📌 Áreas de interés
+## Áreas de interés
 
-- 📊 Data Analytics y visualización de datos
-- 🐍 Python aplicado al análisis de información
-- 🗄️ Bases de datos y SQL Server
-- 🌐 Desarrollo web con React, Next.js y Supabase
-- ⚙️ Automatización de procesos
-- 🧪 QA, testing y calidad de software
-- ☁️ Cloud y despliegue de aplicaciones
-- 🤖 Inteligencia Artificial y Machine Learning aplicado
+- Data Analytics y visualización de datos
+- Python aplicado al análisis de información
+- Bases de datos y SQL Server
+- Desarrollo web con React, Next.js y Supabase
+- Automatización de procesos
+- QA, testing y calidad de software
+- Cloud y despliegue de aplicaciones
+- Inteligencia Artificial y Machine Learning aplicado
 
 ---
 
-## 🧩 Proyectos destacados
+## Proyectos destacados
 
 ### Sistema web de reservas para barberías y spa
 
@@ -168,7 +152,7 @@ Características principales:
 ---
 
 
-## 🌱 Actualmente estoy aprendiendo
+## Actualmente estoy aprendiendo
 
 - SQL Server para consultas, filtros, agregaciones y joins.
 - Python para análisis de datos y automatización.
@@ -179,7 +163,7 @@ Características principales:
 
 ---
 
-## 🎯 Objetivo profesional
+## Objetivo profesional
 
 Busco oportunidades para aplicar mis conocimientos en proyectos reales relacionados con **analítica de datos, desarrollo de software, automatización y calidad de software**.
 
@@ -187,14 +171,14 @@ Mi objetivo es seguir creciendo como profesional de tecnología, aportando soluc
 
 ---
 
-## 🌎 Idiomas
+## Idiomas
 
 - Español: Nativo
 - Inglés: Avanzado
 
 ---
 
-## 📫 Contacto
+## Contacto
 
 <p>
   <a href="https://www.linkedin.com/in/leonardocn/">
@@ -216,7 +200,7 @@ Mi objetivo es seguir creciendo como profesional de tecnología, aportando soluc
 
 ---
 
-<h3 align="center">Gracias por visitar mi perfil 🚀</h3>
+<h3 align="center">Gracias por visitar mi perfil</h3>
 
 <p align="center">
 Siempre abierto a aprender, colaborar y construir soluciones con impacto.
