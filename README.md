@@ -1,37 +1,100 @@
-<h1 align="center">Hola, soy Leonardo Matías Condori Navarro 👋</h1>
+<div align="center">
 
-<h3 align="center">
-Estudiante de Ingeniería de Software | Data Analytics | Python | SQL Server | Power BI | Desarrollo Web
-</h3>
+```txt
+╭────────────────────────────────────────────────────────────────╮
+│                                                                │
+│   leonardo@dev:~$ whoami                                       │
+│                                                                │
+│   Leonardo Matías Condori Navarro                              │
+│   Estudiante de Ingeniería de Software · Lima, Perú            │
+│                                                                │
+│   → Data Analytics · Desarrollo Web · Bases de datos           │
+│   → Automatización · QA/Testing · Soluciones tecnológicas      │
+│                                                                │
+╰────────────────────────────────────────────────────────────────╯
+```
 
-<p align="center">
-  <a href="https://github.com/Leonardnt01">
-    <img src="https://komarev.com/ghpvc/?username=TU_USUARIO_GITHUB&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  </a>
-</p>
+<a href="https://linkedin.com/in/leonardo-condori">
+  <img src="https://img.shields.io/badge/linkedin-3FB950?style=flat-square&logo=linkedin&logoColor=0D1117&labelColor=0D1117" alt="LinkedIn">
+</a>
+<a href="mailto:TU_CORREO_PROFESIONAL">
+  <img src="https://img.shields.io/badge/correo-3FB950?style=flat-square&logo=gmail&logoColor=0D1117&labelColor=0D1117" alt="Correo">
+</a>
+<a href="https://portafolio-lc.vercel.app/">
+  <img src="https://img.shields.io/badge/portafolio-3FB950?style=flat-square&logo=vercel&logoColor=0D1117&labelColor=0D1117" alt="Portafolio">
+</a>
+<img src="https://img.shields.io/badge/estado-buscando%20pr%C3%A1cticas%20%7C%20primer%20empleo-0D1117?style=flat-square&labelColor=0D1117&color=21262D" alt="Estado">
 
----
+</div>
 
-## 👨‍💻 Sobre mí
+```console
+leonardo@dev:~$ cat perfil.yml
+```
 
-Soy estudiante de **Ingeniería de Software** en la **Universidad Tecnológica del Perú**, actualmente en IX ciclo.  
-Me interesa el desarrollo de soluciones tecnológicas orientadas a **datos, automatización, desarrollo web y calidad de software**.
+```yaml
+nombre:       Leonardo Matías Condori Navarro
+usuario:      Leonardnt01
+ubicacion:    Lima, Perú
+universidad:  Universidad Tecnológica del Perú
+carrera:      Ingeniería de Software — IX ciclo
 
-Tengo experiencia académica y personal trabajando con herramientas como **Python, SQL Server, Power BI, Excel avanzado, Power Query, Next.js, React, Supabase, Java y SQLite**.
+perfil:
+  - Estudiante de Ingeniería de Software con enfoque en datos, desarrollo web y automatización.
+  - Interés en construir soluciones tecnológicas útiles, ordenadas y orientadas a resultados.
+  - Experiencia combinando herramientas de software, análisis de información y calidad de procesos.
 
-Actualmente estoy fortaleciendo mi perfil hacia roles como:
+enfoque:
+  - Data Analytics con Python, SQL Server, Power BI, Excel y Power Query
+  - Desarrollo web con React, Next.js, TypeScript, Tailwind CSS y Supabase
+  - Bases de datos, automatización de procesos y testing de software
+  - Machine Learning aplicado a gestión, planificación y toma de decisiones
 
-- Analista de Datos Junior
-- Practicante de Data Analytics
-- Desarrollador de Software Junior
-- Desarrollador Full Stack Junior
-- QA / Testing Trainee
+buscando:
+  - Prácticas preprofesionales
+  - Primer empleo en tecnología
+  - Oportunidades como Analista de Datos Junior o Desarrollador Junior
+```
 
----
+```console
+leonardo@dev:~$ tree ~/stack
+```
 
-## 🚀 Tecnologías y herramientas
-
-### Lenguajes
+```bash
+~/stack
+├── datos/
+│   ├── python
+│   ├── sql-server
+│   ├── power-bi
+│   ├── power-query
+│   ├── excel
+│   └── sqlite
+│
+├── web/
+│   ├── javascript
+│   ├── typescript
+│   ├── react
+│   ├── next.js
+│   ├── tailwind-css
+│   └── supabase
+│
+├── mobile/
+│   ├── java
+│   ├── android-studio
+│   └── sqlite
+│
+├── testing/
+│   ├── jmeter
+│   ├── selenium-ide
+│   └── iso-iec-25010
+│
+└── herramientas/
+    ├── git
+    ├── github
+    ├── vercel
+    ├── power-automate
+    ├── microsoft-teams
+    └── sharepoint
+```
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
