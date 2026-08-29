@@ -82,11 +82,6 @@ leonardo@dev:~$ tree ~/stack
 │   ├── android-studio
 │   └── sqlite
 │
-├── testing/
-│   ├── jmeter
-│   ├── selenium-ide
-│   └── iso-iec-25010
-│
 └── herramientas/
     ├── git
     ├── github
